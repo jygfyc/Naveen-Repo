@@ -1,0 +1,19 @@
+package arraylist;
+import java.util.*;
+
+public class Arm {
+	 int m=10;
+	public static void main(String args[]) {
+		 Scanner sc=new Scanner(System.in);
+		 
+		 try {
+			 ArrayList<Integer> list = new ArrayList<>();
+	            list.add(1);
+	            System.out.println(list.get(5));
+		 }
+		 catch(Exception e) {
+			 System.out.println(e);
+		 }
+	}
+
+}

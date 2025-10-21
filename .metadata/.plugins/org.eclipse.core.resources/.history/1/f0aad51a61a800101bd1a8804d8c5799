@@ -1,0 +1,18 @@
+package queue123;
+import java.util.*;
+public class priq1 {
+
+	public static void main(String[] args) {
+	PriorityQueue<Integer>pq=new PriorityQueue<>();
+	pq.add(3);
+	pq.offer(2);
+	pq.offer(45);
+	pq.add(44);
+	pq.add(1);
+	System.out.println(pq);
+	//add-offer,add
+	//retrival-peek
+	//removal-poll,remove
+	}
+
+}

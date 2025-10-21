@@ -1,0 +1,23 @@
+package arraylist;
+import java.util.*;
+public class AL5 {
+	
+	static Scanner sc=new Scanner(System.in);
+	static void m1(int a,int b) {
+		try {
+			int res=a/b;
+			System.out.print(res);
+		}
+		catch(ArithmeticException e) {
+			System.out.print(e);
+			System.out.print("Dvision with Zero is not possible");
+			
+			
+		}
+		
+	}
+	public static void main(String args[]) {
+		m1(sc.nextInt(),sc.nextInt());
+	}
+
+}

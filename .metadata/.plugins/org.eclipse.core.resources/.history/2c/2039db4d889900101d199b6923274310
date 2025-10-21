@@ -1,0 +1,17 @@
+package arraylist;
+import java.util.*;
+
+public class Arm {
+	 int m=10;
+	public static void main(String args[]) {
+		 Scanner sc=new Scanner(System.in);
+		 
+		 try {
+			 int a=(int)"abs";
+		 }
+		 catch(IndexOutOfBoundsException e) {
+			 System.out.println(e);
+		 }
+	}
+
+}

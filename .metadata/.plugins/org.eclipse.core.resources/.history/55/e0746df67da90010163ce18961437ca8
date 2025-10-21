@@ -1,0 +1,23 @@
+package set12;
+import java.util.*;
+public class set13 {
+
+	public static void main(String[] args) {
+		TreeSet<Integer>tr=new TreeSet<>();
+		tr.add(3);
+		tr.add(44);
+		tr.add(9);
+		tr.add(1);
+		tr.add(55);
+		tr.add(2);
+		System.out.println(tr);
+		
+		System.out.println(tr.headSet(10));
+		System.out.println(tr.tailSet(10));
+		tr.addFirst(69);
+		tr.addLast(79);
+		System.out.println(tr);
+
+	}
+
+}

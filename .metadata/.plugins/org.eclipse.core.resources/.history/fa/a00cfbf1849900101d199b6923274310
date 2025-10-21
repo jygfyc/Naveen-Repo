@@ -1,0 +1,26 @@
+package arraylist;
+import java.util.*;
+
+public class Arm {
+	
+	static Scanner sc=new Scanner(System.in);
+	static void m1(int a,int b) {
+		try {
+			System.exit(0);
+			int res=a/b;
+			System.out.print(res);
+		}
+		catch(Exception e) {
+//			throw(e);
+			System.out.println(e.getMessage().getClass());
+//			System.out.print("Division with Zero is not possible");
+		}finally {
+			System.out.print("tdcfvgsabhas");
+		}
+		
+	}
+	public static void main(String args[]) {
+		m1(42,0);
+	}
+
+}
